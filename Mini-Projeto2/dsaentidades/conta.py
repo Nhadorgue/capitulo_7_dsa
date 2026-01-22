@@ -12,7 +12,7 @@ from datetime import datetime
 from dsautilitarios.exceptions import SaldoInsuficienteError
 
 # Define a classe abstrata Conta, que serve como base para outros tipos de contas
-class Conta(ABC):
+class Conta(ABC):   ### SUPER CLASSE
     
     """
     Classe base abstrata para contas bancárias.
@@ -41,14 +41,14 @@ class Conta(ABC):
         Conta._total_contas += 1
 
     # Propriedade para acessar o saldo de forma controlada
-    @property
+    @property   ### DECORADORES = 
     def saldo(self):
 
         """Getter para o saldo, permitindo acesso controlado."""
         return self._saldo
 
     # Método de classe para consultar o número total de contas
-    @classmethod
+    @classmethod    ### DECORADORES = 
     def get_total_contas(cls):
 
         """Método de classe para obter o número total de contas criadas."""
@@ -74,7 +74,7 @@ class Conta(ABC):
 
     # Método abstrato que deve ser implementado pelas subclasses
     @abstractmethod
-    def sacar(self, valor: float):
+    def sacar(self, valor: float):  
 
         """Método abstrato para sacar um valor. Deve ser implementado pelas subclasses."""
 
@@ -99,7 +99,7 @@ class Conta(ABC):
         print("--------------------------------------\n")
 
 # Define a subclasse ContaCorrente
-class ContaCorrente(Conta):
+class ContaCorrente(Conta):   ###   CLASSE FILHA
 
     """
     Subclasse que representa uma conta corrente.
