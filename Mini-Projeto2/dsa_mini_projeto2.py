@@ -44,13 +44,13 @@ def menu_conta(banco):
             # Lê a opção do usuário
             opcao = input("Escolha uma opção: ")
 
-            if opcao == '1':
+            if opcao == '1':#Depositar
 
                 # Deposita valor na conta
                 valor = float(input("Digite o valor para depósito: "))
                 conta.depositar(valor)
             
-            elif opcao == '2':
+            elif opcao == '2':#Saque
                 
                 # Tenta realizar um saque
                 try:
@@ -61,12 +61,12 @@ def menu_conta(banco):
                 except SaldoInsuficienteError as e:
                     print(f"Erro na operação: {e}")
             
-            elif opcao == '3':
+            elif opcao == '3':#Ver extrato
                 
                 # Exibe o extrato da conta
                 conta.extrato()
             
-            elif opcao == '4':
+            elif opcao == '4':#voltar ao principal
                 
                 # Sai do menu da conta e retorna ao menu principal
                 break

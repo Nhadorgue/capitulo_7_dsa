@@ -3,7 +3,7 @@
 # Módulo para exceções customizadas da aplicação.
 
 # Define a exceção para saldo insuficiente em operações de saque
-class SaldoInsuficienteError(Exception):
+class SaldoInsuficienteError(Exception):#Exception = classe base/padrão do python
 
     """Exceção levantada quando uma operação de saque excede o saldo disponível."""
 

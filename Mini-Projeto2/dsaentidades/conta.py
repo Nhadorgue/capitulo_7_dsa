@@ -12,7 +12,7 @@ from datetime import datetime
 from dsautilitarios.exceptions import SaldoInsuficienteError
 
 # Define a classe abstrata Conta, que serve como base para outros tipos de contas
-class Conta(ABC):   ### SUPER CLASSE
+class Conta(ABC):   ### SUPER CLASSE = classe abstrata
     
     """
     Classe base abstrata para contas bancárias.
@@ -41,7 +41,7 @@ class Conta(ABC):   ### SUPER CLASSE
         Conta._total_contas += 1
 
     # Propriedade para acessar o saldo de forma controlada
-    @property   ### DECORADORES = 
+    @property   ### DECORADORES = O decorador funciona como uma “função de ordem superior” que recebe outra função (ou método/classe) como argumento e retorna uma nova versão dela, geralmente adicionando alguma funcionalidade extra. "property = "
     def saldo(self):
 
         """Getter para o saldo, permitindo acesso controlado."""
@@ -73,7 +73,7 @@ class Conta(ABC):   ### SUPER CLASSE
             print("Valor de depósito inválido.")
 
     # Método abstrato que deve ser implementado pelas subclasses
-    @abstractmethod
+    @abstractmethod # = placeholder = Método abstrato = "A IMPLEMENTAÇÃO DE SACAR VAI FICAR NA SUBCLASSE. CONCEITO DE POLIMORFISMO. O SAQUE DE CONTA CORRENTE SERÁ DIFERENTE DE CONTA POUPANÇA"
     def sacar(self, valor: float):  
 
         """Método abstrato para sacar um valor. Deve ser implementado pelas subclasses."""
